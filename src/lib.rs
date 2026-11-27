@@ -29,8 +29,8 @@ pub struct PlasmaAmm {
 }
 
 impl Amm for PlasmaAmm {
-    fn label(&self) -> String {
-        "Plasma".to_string()
+    fn label(&self) -> &'static str {
+        "Plasma"
     }
 
     fn program_id(&self) -> Pubkey {
